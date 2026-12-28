@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Strivon
+Comment=Scrollable Wayland desktop
+Comment[ru]=Прокручиваемое окружение рабочего стола Wayland
+Exec=/usr/local/bin/strivon session
+TryExec=/usr/local/bin/strivon
+Type=Application
