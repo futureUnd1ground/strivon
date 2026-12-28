@@ -2,6 +2,18 @@
 
 Сессия Wayland для Arch Linux и CachyOS на базе Niri. Рабочее название — Strivon. Другие варианты названия — Vantrel, Skelvi и Ordessa.
 
+## Скриншоты
+
+Снято во вложенной сессии Niri.
+
+| Системный лаунчер | Поиск приложений с описаниями |
+| --- | --- |
+| [![Главное меню Strivon](docs/screenshots/system-launcher.png)](docs/screenshots/system-launcher.png) | [![Список приложений с описаниями пакетов](docs/screenshots/app-search.png)](docs/screenshots/app-search.png) |
+| **Настройки** | **Панель и календарь** |
+| [![Раздел настроек Strivon](docs/screenshots/settings.png)](docs/screenshots/settings.png) | [![Системная панель с раскрытым календарём](docs/screenshots/panel-calendar.png)](docs/screenshots/panel-calendar.png) |
+
+[Проверенные функции и отличия от Omarchy](docs/bar-omarchy-parity.md)
+
 ## Запуск
 
 ```sh
